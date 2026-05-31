@@ -1,0 +1,14 @@
+public class function {
+    static void printN(int n) {
+    if (n > 3)
+        return;
+        printN(n + 1);
+        System.out.println(n);
+    }
+    public static void main(String[] args) {
+        printN(1);
+    }
+
+
+    
+}
